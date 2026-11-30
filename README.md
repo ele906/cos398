@@ -4,11 +4,12 @@ This is a curated set of results from projects in `/n/fs/goose`, including SAE a
 
 ## Top 10 SAE activation graphs
 
-| Layer | Graph |
-| --- | --- |
-| `down.2.1` | [Mean, SD, and contrast](down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) |
-| `mid.0` | [Mean, SD, and contrast](mid0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) |
-| `up.0.0` | [Mean, SD, and contrast](up_0_0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) |
+| Layer | Graph | Category-average activation overlays |
+| --- | --- | --- |
+| `down.2.1` | [Mean, SD, and contrast](down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) | [Average pixel-map overlays](down_2_1_sae_group_activations/README.md#average-pixel-map-overlays) |
+| `mid.0` | [Mean, SD, and contrast](mid0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) | [Average pixel-map overlays](mid0_sae_group_activations/README.md#average-pixel-map-overlays) |
+| `up.0.0` | [Mean, SD, and contrast](up_0_0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) | [Average pixel-map overlays](up_0_0_sae_group_activations/README.md#average-pixel-map-overlays) |
+| `up.0.1` | [Mean, SD, and contrast](up_0_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) | [Average pixel-map overlays](up_0_1_sae_group_activations/README.md#average-pixel-map-overlays) |
 
 For each image, the renderer averages each feature over spatial positions. The left panels show the raw group mean and sample SD across 100 images. The right panels subtract the mean of the other 11 group means from each group mean. The renderer takes the union of the 10 highest-mean features in each group and ranks those candidates by their peak group's raw contrast.
 
