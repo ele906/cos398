@@ -15,6 +15,19 @@ In the face-region runs, we updated the SAE using activation vectors at 16 × 16
 
 The fine-tuned group activation charts use the three **face-region** checkpoints. Each checkpoint defines its own feature dictionary. Absolute MSE values depend on the layer’s activation scale and test split.
 
+### Reconstruction outside the face box
+
+For the `mid.0` and `up.0.0` runs, we also evaluated the same checkpoints on all activation-grid cells whose centers fell outside the detected face box. Training and checkpoint selection used the face region. The plot shows outside-face validation MSE by epoch, with the pretrained SAE at epoch 0.
+
+![Outside-face validation reconstruction MSE for mid.0 and up.0.0](outside_face_validation_curves.png)
+
+| Layer | Test images | Outside-face test MSE, pretrained → fine-tuned | Reduction |
+| --- | ---: | ---: | ---: |
+| `mid.0` | 179 | 4.097 → 3.983 | 2.8% |
+| `up.0.0` | 179 | 5.802 → 5.511 | 5.0% |
+
+Both runs used the same Concept2Concept annotation export. The box coordinates came from the `<OD>` object-detection output of `microsoft/Florence-2-base-ft`. The training code selected rows with source `objects` and label `human face`. The boxes were automatic and unreviewed.
+
 ## Joint detection fine-tuning at down.2.1
 
 In a separate run, we fine-tuned the `down.2.1` SAE jointly with a spatial box-prediction head for five epochs on a 720/240/240 split. C2C supplied the kimono and flower boxes. The objective combined normalized reconstruction MSE, objectness binary cross-entropy, and Smooth L1 box regression with weights 1, 1, and 5. The selected checkpoint was epoch 5, which had the lowest combined validation loss.
