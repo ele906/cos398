@@ -1,0 +1,23 @@
+{
+  "targets": "/n/fs/goose/sae-training/c2c_box_targets.csv",
+  "residuals": "/n/fs/goose/sae-training/residuals",
+  "epochs": 5,
+  "sae_lr": 1e-06,
+  "head_lr": 0.001,
+  "reconstruction_weight": 1.0,
+  "objectness_weight": 1.0,
+  "box_weight": 5.0,
+  "positive_weight": 32.0,
+  "seed": 17,
+  "block": "unet.down_blocks.2.attentions.1",
+  "spatial_shape": [
+    16,
+    16
+  ],
+  "freeze_sae": false,
+  "train_images": 720,
+  "validation_images": 240,
+  "test_images": 240,
+  "best_validation_loss": 0.2737404640143116,
+  "interpretation": "Held-out box agreement with C2C teacher labels; not independent box accuracy"
+}

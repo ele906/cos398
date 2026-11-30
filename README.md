@@ -19,6 +19,8 @@ The [mid.0 pixelwise analysis](mid0_pixelwise_activations/README.md) computes a 
 
 ## Activation tuning
 
+[SAE fine-tuning by layer](sae_finetuning/README.md) collects the learning curves and held-out results.
+
 The [fine-tuned mid.0 stability report](mid0_stability/README.md) evaluates 17,400 image conditions across ten group-associated features, twelve prompt groups, five seeds, and 29 multipliers through ±100. It includes landmark-detection curves, sampled failure boundaries, coefficient measurements, and review sheets; human facial-quality evaluation remains pending.
 
 The feature intervention work on the original biased race/gender dataset is collected under [`tuning_activations/`](tuning_activations/). See the [feature 138 report](tuning_activations/feature_138/README.md): it replays the original prompts and seeds for the Middle Eastern women group across 19 alpha values. The earlier hand-prompted scarf/no-scarf exploration remains in [`sae_activation_tuning/race_gender_feature_interventions/`](sae_activation_tuning/race_gender_feature_interventions/) as a separate archive.
