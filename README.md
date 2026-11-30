@@ -2,6 +2,18 @@
 
 This is a curated set of results from projects in `/n/fs/goose`, including SAE activation analysis, feature interventions, concept localization, detector evaluation, and image-generation composition checks. It contains selected figures and summary tables, not the full debiasing checkout, raw image datasets, model weights, or run dumps.
 
+## Top 10 SAE activation graphs
+
+| Layer | Graph |
+| --- | --- |
+| `down.2.1` | [Mean, SD, and contrast](down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) |
+| `mid.0` | [Mean, SD, and contrast](mid0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) |
+| `up.0.0` | [Mean, SD, and contrast](up_0_0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) |
+
+For each image, the renderer averages each feature over spatial positions. The left panels show the raw group mean and sample SD across 100 images. The right panels subtract the mean of the other 11 group means from each group mean. The renderer takes the union of the 10 highest-mean features in each group and ranks those candidates by their peak group's raw contrast.
+
+The [mid.0 pixelwise analysis](mid0_pixelwise_activations/README.md) computes a different quantity. At each spatial position, it subtracts the mean across all 1,200 images from the category mean and divides by the SD across all 1,200 images.
+
 ## Activation tuning
 
 The [fine-tuned mid.0 stability report](mid0_stability/README.md) evaluates 17,400 image conditions across ten group-associated features, twelve prompt groups, five seeds, and 29 multipliers through ±100. It includes landmark-detection curves, sampled failure boundaries, coefficient measurements, and review sheets; human facial-quality evaluation remains pending.
