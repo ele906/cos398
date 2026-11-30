@@ -4,6 +4,8 @@ This is a curated set of results from projects in `/n/fs/goose`, including SAE a
 
 ## Top 10 SAE activation graphs
 
+The [layer report](layers/REPORT.md) embeds all four charts.
+
 | Layer | Graph | Category-average activation overlays |
 | --- | --- | --- |
 | `down.2.1` | [Mean, SD, and contrast](down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png) | [Average pixel-map overlays](down_2_1_sae_group_activations/README.md#average-pixel-map-overlays) |

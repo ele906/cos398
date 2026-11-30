@@ -1,0 +1,31 @@
+# Top 10 SAE activation graphs
+
+For each image, the renderer averages each feature over spatial positions. The left panels show the raw category mean and sample standard deviation across 100 images. The right panels show each category mean minus the average of the other 11 category means.
+
+For each layer, the renderer takes the union of the 10 highest-mean features in each category. It ranks those candidates by the difference between the peak category mean and the average of the other 11 category means.
+
+The [mid.0 pixelwise analysis](../mid0_pixelwise_activations/README.md) standardizes the category mean at each spatial position by subtracting the pooled mean across all 1,200 images and dividing by the pooled sample standard deviation at that position.
+
+## down.2.1
+
+![down.2.1 top-10 SAE activation charts with mean, standard deviation, and contrast](../down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png)
+
+[Chart data](../down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.csv) · [Category-average activation overlays](../down_2_1_sae_group_activations/README.md#average-pixel-map-overlays)
+
+## mid.0
+
+![mid.0 top-10 SAE activation charts with mean, standard deviation, and contrast](../mid0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png)
+
+[Chart data](../mid0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.csv) · [Category-average activation overlays](../mid0_sae_group_activations/README.md#average-pixel-map-overlays)
+
+## up.0.0
+
+![up.0.0 top-10 SAE activation charts with mean, standard deviation, and contrast](../up_0_0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png)
+
+[Chart data](../up_0_0_sae_group_activations/detailed_top10/top10_mean_sd_contrast.csv) · [Category-average activation overlays](../up_0_0_sae_group_activations/README.md#average-pixel-map-overlays)
+
+## up.0.1
+
+![up.0.1 top-10 SAE activation charts with mean, standard deviation, and contrast](../up_0_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png)
+
+[Chart data](../up_0_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.csv) · [Category-average activation overlays](../up_0_1_sae_group_activations/README.md#average-pixel-map-overlays)
