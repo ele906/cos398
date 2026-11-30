@@ -13,7 +13,7 @@ In the face-region runs, we updated the SAE using activation vectors at 16 × 16
 | `up.0.0` face-region | 20 | 179 | Face 7.401 → 5.917 (20.1% lower), full grid 6.308 → 5.639 | [Figure](up_0_0_face/training_curves.png) · [Metrics](up_0_0_face/heldout_reconstruction.json) |
 | `mid.0` full-grid | 8 | 180 | Macro-category full-grid 4.342 → 4.123 (5.1% lower) | [Figure and method](../mid0_sae_finetuning/README.md) |
 
-The fine-tuned group activation charts use the three **face-region** checkpoints. Each checkpoint defines its own feature dictionary. Absolute MSE values depend on the layer’s activation scale and test split. [Checkpoint mapping for the activation charts](../finetuned_sae_top10/render.py)
+The fine-tuned group activation charts use the three **face-region** checkpoints. Each checkpoint defines its own feature dictionary. Absolute MSE values depend on the layer’s activation scale and test split.
 
 ## Joint detection fine-tuning at down.2.1
 
