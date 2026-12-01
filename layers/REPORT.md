@@ -1,6 +1,8 @@
 # Top 10 SAE activation graphs
 
-![Top three contrastive SAE features per layer](top3_contrastive_features_by_layer.png)
+![Top three contrastive SAE features in down.2.1, mid.0, and up.0.0](top3_contrastive_features_three_layers.png)
+
+[View the four-layer figure, including up.0.1](top3_contrastive_features_by_layer.png).
 
 [Download the three-layer PDF](top_contrastive_features.pdf) (down.2.1, mid.0, and up.0.0).
 
