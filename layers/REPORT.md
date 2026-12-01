@@ -35,3 +35,10 @@ The [mid.0 pixelwise analysis](../mid0_pixelwise_activations/README.md) standard
 ![up.0.1 top-10 SAE activation charts with mean, standard deviation, and contrast](../up_0_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png)
 
 [Chart data](../up_0_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.csv) · [Category-average activation overlays](../up_0_1_sae_group_activations/README.md#average-pixel-map-overlays)
+
+## Spatial activation overlays
+
+Each row shows a U-Net layer and each column shows a prompt category. Features are ranked separately for each layer and category using discovery seeds 100–149. The overlays show held-out seed 150.
+
+- [Rank 1 overlays (PNG)](rank1_three_layer_overlays.png)
+- [Ranks 1–4 overlays (appendix PDF)](ranks1-4_three_layer_overlays.pdf)
