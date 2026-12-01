@@ -8,8 +8,8 @@ Each SAE was fine-tuned on grid cells inside automatic Concept2Concept face boxe
 | `mid.0` | 179 | 4.866 → 4.457 | 4.097 → 3.983 | [Graph](mid0_face/training_curves.png) |
 | `up.0.0` | 179 | 7.401 → 5.917 | 5.802 → 5.511 | [Graph](up_0_0_face/training_curves.png) |
 
-## Validation learning curves
+## Training and validation learning curves
 
-![SAE validation reconstruction loss inside and outside the face box for down.2.1, mid.0, and up.0.0](layer_validation_curves.png)
+![Training loss and validation reconstruction MSE for down.2.1, mid.0, and up.0.0](layer_validation_curves.png)
 
-Each curve shows the percent change in validation MSE relative to the pretrained SAE for that layer and region. Epoch 0 is the pretrained baseline. Negative values indicate lower reconstruction error. The inside-face curve was used to select the checkpoint.
+Training shows the optimization objective relative to epoch 1, the first logged training loss. Validation shows reconstruction MSE inside and outside the face box relative to the pretrained SAE at epoch 0. Each curve starts at 100%. For example, 80% means 20% less loss than at the start.
