@@ -12,6 +12,14 @@ For each layer, the renderer takes the union of the 10 highest-mean features in 
 
 The [mid.0 pixelwise analysis](../mid0_pixelwise_activations/README.md) standardizes the category mean at each spatial position by subtracting the pooled mean across all 1,200 images and dividing by the pooled sample standard deviation at that position.
 
+## Appendix PDFs
+
+Each PDF contains ranks 1–5 on page one and ranks 6–10 on page two.
+
+- [down.2.1 appendix PDF](appendix/down_2_1_rank_1-10_overlays.pdf)
+- [mid.0 appendix PDF](appendix/mid0_rank_1-10_overlays.pdf)
+- [up.0.0 appendix PDF](appendix/up_0_0_rank_1-10_overlays.pdf)
+
 ## down.2.1
 
 ![down.2.1 top-10 SAE activation charts with mean, standard deviation, and contrast](../down_2_1_sae_group_activations/detailed_top10/top10_mean_sd_contrast.png)
