@@ -1,5 +1,7 @@
 # Top 10 SAE activation graphs
 
+[Download the three-layer PDF](top_contrastive_features.pdf) (down.2.1, mid.0, and up.0.0).
+
 For each image, the renderer averages each feature over spatial positions. The left panels show the raw category mean and sample standard deviation across 100 images. The right panels show each category mean minus the average of the other 11 category means.
 
 For each layer, the renderer takes the union of the 10 highest-mean features in each category. It ranks those candidates by the difference between the peak category mean and the average of the other 11 category means.
