@@ -16,9 +16,9 @@ The [mid.0 pixelwise analysis](../mid0_pixelwise_activations/README.md) standard
 
 Each PDF contains ranks 1–5 on page one and ranks 6–10 on page two.
 
-- [down.2.1 appendix PDF](appendix/down_2_1_rank_1-10_overlays.pdf)
-- [mid.0 appendix PDF](appendix/mid0_rank_1-10_overlays.pdf)
-- [up.0.0 appendix PDF](appendix/up_0_0_rank_1-10_overlays.pdf)
+- [down.2.1 appendix PDF](appendix/top10_overlay_down_2_1.pdf)
+- [mid.0 appendix PDF](appendix/top10_overlay_mid_0.pdf)
+- [up.0.0 appendix PDF](appendix/top10_overlay_up_0_0.pdf)
 
 ## down.2.1
 
